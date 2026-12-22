@@ -43,10 +43,14 @@ existing liabilities.
 
 ## Participant continuity
 
+Closure gives at least 90 days' notice, or longer where law or a lease requires it. The operator
+starts helping each resident find housing on the first day of notice. It cannot guarantee a new
+place, and says so at admission. (P020, G015)
+
 Failure response must prioritize lawful wages, housing transition, health records and medication,
 education records, personal property, business ownership, benefits assistance, and references.
 
-No SecondStart participant should lose a lawful lease or ownership interest merely because they
+No participant should lose a lawful lease or ownership interest merely because they
 stop participating.
 
 Housing, employment, family, healthcare, business, and financial records require transfer or
@@ -60,6 +64,9 @@ be secured, weatherprotected, insured, inspected, and reported to applicable aut
 Disposition options include transfer to a qualified organization, sale, community land trust,
 completion and lease or sale, demolition, or transfer to a secured creditor. Independent
 valuation and restrictions in grants, taxes, debt, and property agreements must be respected.
+
+After debts and legal limits, assets go first to nonprofits with a similar mission, then to sale at
+appraised value. Insiders and their relatives may not receive or buy them. (P021)
 
 ## Financial obligations
 

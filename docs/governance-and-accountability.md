@@ -2,7 +2,7 @@
 
 ## Governance principles
 
-SecondStart must separate ownership, governance, management, operations, financial oversight,
+The operator must separate ownership, governance, management, operations, financial oversight,
 participant decisions, housing obligations, and independent evaluation.
 
 The sources propose a nonprofit or charitable organization with independent board oversight,
@@ -10,7 +10,11 @@ but no entity structure has been approved.
 
 ## Proposed organizational model
 
-The source documents describe several possible entities:
+A pilot operator is one nonprofit with a majority-independent board, participant representation, an
+audit and risk committee, and a yearly outside financial review. It adds separate entities when it
+owns housing or runs a business. (P018)
+
+The source documents describe several entities a larger operator might need:
 
 - a program nonprofit receiving charitable funding;
 - a housing entity or entities holding residential assets;
@@ -56,7 +60,9 @@ No committee may replace required public, legal, regulatory, or grant reporting 
 
 Safeguards proposed by the sources include:
 
-- limits on executive contracting and spending authority;
+- two approvers above $5,000 and board approval above $25,000, from day one, reviewed by the board with the
+  first budget (P025);
+- board approval of any insider deal, without the insider voting (P025);
 - dual authorization for large or unusual transactions;
 - separation of purchase, receipt, approval, payment, and reconciliation duties;
 - periodic independent financial review;
@@ -68,7 +74,7 @@ Safeguards proposed by the sources include:
 
 ## Accountability
 
-SecondStart should maintain an accountability register for:
+The operator should maintain an accountability register for:
 
 - board resolutions;
 - delegated authority;

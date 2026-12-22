@@ -1,6 +1,8 @@
 # SecondStart
 
-SecondStart is a proposed reentry and community-development program centered on Quanah, Texas.
+SecondStart is a proposed, location-neutral blueprint for a voluntary reentry and
+community-development program in the United States. Independent local operators would run any site.
+Texas is the first state profile, and Quanah, Texas is the worked local example.
 This repository separates source ideation from independently organized specifications and does not
 represent the source documents as approved policy.
 
@@ -15,16 +17,24 @@ The initial specification set is a consolidation of project vision material. It 
 - a preliminary compatibility assessment for AI Framework.
 
 No policy, eligibility rule, financial estimate, or organizational commitment is established until
-it is recorded as an approved decision.
+it is recorded as an approved decision. The working positions in [Decisions](docs/decisions.md) are
+the project owner's direction, not approved policy.
 
 ## Start here
 
 - [Specification index](docs/specification-index.md)
+- [Blueprint structure](docs/blueprint-structure.md)
+- [Texas state profile](profiles/texas.md)
+- [Quanah local example](examples/quanah.md)
 - [Program model](docs/program-model.md)
 - [Governance and accountability](docs/governance-and-accountability.md)
 - [Participant rights and safety](docs/participant-rights-and-safety.md)
+- [Safeguarding](docs/safeguarding.md)
+- [Healthcare](docs/healthcare.md)
+- [Infrastructure](docs/infrastructure.md)
 - [Housing and family integration](docs/housing-and-family-integration.md)
 - [Education and workforce development](docs/workforce-and-education.md)
+- [Community and local partnerships](docs/community-and-local-partnerships.md)
 - [Financial sustainability](docs/financial-sustainability.md)
 - [Legal and regulatory requirements](docs/legal-and-regulatory.md)
 - [Research and evaluation](docs/research-and-evaluation.md)
@@ -36,6 +46,11 @@ it is recorded as an approved decision.
 - [Assumptions and open questions](docs/assumptions-and-open-questions.md)
 - [Decisions](docs/decisions.md)
 - [Conflicts and gaps](spec/conflicts-and-gaps.md)
+
+## Checking changes
+
+Run `python3 scripts/check_spec.py` after editing. It needs only Python 3 and reports undefined IDs,
+evidence sections that do not exist, and broken links.
 
 ## Source material
 

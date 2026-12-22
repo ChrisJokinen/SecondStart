@@ -2,13 +2,13 @@
 
 ## Core principle
 
-Participation is voluntary and does not make SecondStart a correctional authority. The sources
+Participation is voluntary and does not make the operator a correctional authority. The sources
 explicitly reject a model in which participation becomes a substitute sentence or permanent
 restriction.
 
 ## Rights to be established
 
-Before operations, SecondStart must establish and publish rules for:
+Before operations, the operator must establish and publish rules for:
 
 - informed consent and withdrawal;
 - accurate application and eligibility information;
@@ -34,7 +34,7 @@ optional services. Quitting a program activity must not automatically create los
 housing or wages already earned unless a separate lease or employment agreement authorizes it
 and applicable law permits it.
 
-SecondStart must not promise or imply that it controls parole, probation, professional licensing,
+The operator must not promise or imply that it controls parole, probation, professional licensing,
 healthcare benefits, or immigration status.
 
 ## Eligibility and due process
@@ -50,11 +50,49 @@ Rumors, allegations, generalized labels, or stigmatizing histories must not subs
 verified records. An applicant should receive notice of the applicable information and an
 opportunity to correct or contest factual errors where a decision depends on them.
 
-The proposed exclusion for serious violence against children or vulnerable adults requires
-jurisdiction-specific legal definitions and professional legal review. No definition or
-automatic disqualification is established here.
+The working position is a fixed exclusion from the whole program for a conviction or guilty plea for
+either of the following (P005):
+
+- a defined violent or sexual crime against a child, elderly person, or dependent vulnerable adult;
+  or
+- rape or another violent sexual offense against any adult.
+
+Its purpose is to protect the host community and participants. An open warrant or pending
+charge for one of these crimes pauses the application until the case is resolved. A dismissed charge
+or acquittal does not trigger the exclusion, but may be weighed in individual review where lawful.
+The exclusion needs legal definitions for each state, and no offense list has been approved.
+
+## Community veto
+
+A host community may veto any proposed placement through a trained local panel (P005, P006).
+
+What the panel sees, after the applicant agrees in writing:
+
+- the applicant's name;
+- the public criminal record; and
+- the operator's placement plan.
+
+It does not see medical, treatment, sealed, or juvenile records. An applicant who does not agree to
+the review cannot be placed in that community, but stays in the program.
+
+The rules for a veto are:
+
+- the reason is written down, and may be any concern except race, religion, disability, or another
+  protected trait;
+- members are trained, declare conflicts, and keep what they see confidential;
+- names and records are not announced to the public;
+- the applicant receives the reason and may appeal to the outside reviewer, who may overturn a veto
+  only for a prohibited reason or a broken process (P026);
+- a vetoed person stays in the program and is offered another site, non-residential services, or
+  referrals (P027); and
+- the panel has no say over where someone may lawfully choose to live outside the program.
+
+No operator should use the veto until state counsel confirms it is lawful (G012).
 
 ## Privacy and consent
+
+Outside healthcare providers keep medical records. The operator holds only what a participant agrees
+to share for a specific need. (P014)
 
 Medical, substance-use, family, disability, legal, and criminal-history information requires
 separate consent and limited handling. Intake staff must not diagnose, make medical decisions,
@@ -64,6 +102,9 @@ Records should follow data minimization, retention, access, correction, breach r
 secure disposal rules.
 
 ## Exploitation protections
+
+The operator holds no participant money except housing deposits, kept separately under state law.
+Wages go directly to the participant. (P010)
 
 The sources prohibit several coercive practices:
 
@@ -88,6 +129,9 @@ line management for unsafe-work complaints.
 Training and work must be separated where pay or wage requirements differ.
 
 ## Complaint and remedy
+
+An independent reviewer from outside the community hears complaints and appeals and reports to the
+board, not management (P011). This does not replace anyone's right to go to a court or agency.
 
 The organization should provide:
 
