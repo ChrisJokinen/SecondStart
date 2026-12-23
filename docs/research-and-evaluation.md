@@ -2,7 +2,7 @@
 
 ## Evaluation purpose
 
-SecondStart should produce credible evidence about participant, community, organizational,
+The operator should produce credible evidence about participant, community, organizational,
 and economic outcomes. Evaluation must not become surveillance or punitive ranking.
 
 An independent evaluator or review body should be considered. No individual staff member or
@@ -85,7 +85,9 @@ Measures should separate:
 - intermediate changes;
 - and attributable impact.
 
-The sources require follow-up, but no follow-up period or comparison method is established.
+The pilot follows consenting participants for 24 months. Brief check-ins at 36 and 60 months are
+optional and need separate consent and funding (P019, G019). No comparison method is established,
+because a pilot of up to 10 people is too small to support one.
 
 Examples of data points include housing tenure, wage and employment status, credential completion,
 business survival, debt and savings, schooling, healthcare continuity, participant complaints,
@@ -94,6 +96,10 @@ local purchasing and hiring, property condition, infrastructure performance, and
 No measure should imply that income or housing alone proves public benefit.
 
 ## Study design
+
+A pilot is judged on whether the model can be run safely, lawfully, and on budget, and makes no
+causal claims (P019). Research consent is a separate opt-in that never affects services, and
+small-group results are combined or withheld (P024).
 
 The final evaluation design requires decisions about:
 

@@ -3,12 +3,12 @@
 ## Purpose
 
 Education and workforce development should increase participant options, not require a permanent
-job or business inside SecondStart. Training must lead toward verifiable skills and external
+job or business inside the program. Training must lead toward verifiable skills and external
 economic opportunity.
 
 ## Foundational education
 
-SecondStart may provide or arrange:
+The operator may provide or arrange:
 
 - reading and written communication;
 - mathematics;
@@ -50,6 +50,12 @@ planning should include:
 
 No participant should be required to accept a particular employer or placement.
 
+## Paid work
+
+Work that benefits the operator, a business, or a customer is paid employment. Only true instruction,
+such as classes and practice exercises, may be unpaid (P009). State counsel should confirm where the
+line falls.
+
 ## Apprenticeships
 
 Apprenticeship or lead-worker progression should use demonstrated competency and written
@@ -79,9 +85,14 @@ Proposals include:
 - supplier access; and
 - business succession or transfer.
 
-Participant businesses must have real customers outside SecondStart where independent
+Participant businesses must have real customers outside the operator where independent
 sustainability is the goal. The program should not create guaranteed internal customers,
 subsidized competition, or permanent dependence on grant funding.
+
+## Operator businesses
+
+The operator works with existing employers first. It may run a business only to fill a proven gap, in
+a separate legal entity, at full-cost prices, after independent review. (P015)
 
 ## Contractor development
 
@@ -98,7 +109,7 @@ Contractor training should cover:
 - insurance and bonding; and
 - independent inspection.
 
-SecondStart procurement should use fair, disclosed rules and should not use participant labor
+Operator procurement should use fair, disclosed rules and should not use participant labor
 or program subsidies to undercut local contractors.
 
 ## Professional reentry
@@ -115,5 +126,5 @@ Professionals require occupation-specific review of:
 - employer and board rules; and
 - lawful scope of practice.
 
-SecondStart should arrange access to legal and licensing professionals but cannot guarantee
+The operator should arrange access to legal and licensing professionals but cannot guarantee
 reinstatement.

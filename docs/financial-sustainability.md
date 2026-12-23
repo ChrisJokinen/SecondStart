@@ -2,7 +2,7 @@
 
 ## Financial principles
 
-SecondStart must separate charitable funding, public grants, commercial activity, participant
+The operator must separate charitable funding, public grants, commercial activity, participant
 payments, property ownership, debt, and personal financial assistance. A source of funds cannot
 be assumed to be unrestricted or immediately available.
 
@@ -48,7 +48,7 @@ confirmed. Reimbursement requirements may create short-term liquidity needs.
 
 ## Financial model
 
-Before property acquisition or expansion, SecondStart should create a time-based model covering:
+Before property acquisition or expansion, the operator should create a time-based model covering:
 
 - capital costs;
 - operating costs;
@@ -92,7 +92,10 @@ subsidy terms.
 
 ## Operating reserves and controls
 
-The sources require board-approved reserve targets, but no amount is established.
+Before the first admission, the operator holds a protected fund covering its calculated closure cost
+plus three months of operating costs in unrestricted cash. It must hold six months before any growth
+(P012). This follows the three-to-six-month range in E014 §9. See G014.
+
 Controls should include:
 
 - separation of financial duties;

@@ -4,6 +4,9 @@
 > authoritative project policy. Statements in these files are proposals unless independently
 > confirmed through an approved decision record.
 
+> **Quanah is an example only.** Several source files describe a Quanah pilot as if it were planned.
+> It is not: no site is planned or proposed there. Read those passages as illustrations.
+
 ## Source documents
 
 | Source | Primary subject |
@@ -35,7 +38,7 @@
 | `Personal financial independence.md` | Savings, banking, debt, credit, wages, benefits, and financial education |
 | `Professional reentry and licensing.md` | Professional credentials, licensing, supervised practice, and liability |
 | `Professional reentry concerns.md` | Regulatory barriers, employers, professional identity, and reentry pathways |
-| `Failure and exit planning,md` | Failure stages, continuity, participant protections, assets, and orderly closure |
+| `Failure and exit planning.md` | Failure stages, continuity, participant protections, assets, and orderly closure |
 
-The last source filename is reproduced exactly as supplied. It may be normalized in a later
-documentation change after explicit approval.
+The last source was supplied as `Failure and exit planning,md`. It was renamed on 2026-12-22 with the
+project owner's approval. Its content is unchanged.

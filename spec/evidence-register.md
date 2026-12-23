@@ -31,14 +31,27 @@ a source document proposes or mentions it.
 | E024 | `Personal financial independence.md` | Banking, wages, savings, debt, benefits, and financial education |
 | E025 | `Professional reentry and licensing.md` | Professional qualifications, licensing, supervised practice, and liability |
 | E026 | `Professional reentry concerns.md` | Licensing barriers, employer concerns, professional identity, and reentry |
-| E027 | `Failure and exit planning,md` | Failure stages, continuity, participant protection, property, and closure |
+| E027 | `Failure and exit planning.md` | Failure stages, continuity, participant protection, property, and closure |
+| E028 | `Education and vocational training.md` | Foundational education, vocational pathways, apprenticeships, and education partners |
+
+E028 was added after the others because the file was missing from the first version of this
+register. Existing IDs were kept so that references stay stable.
+
+Cite evidence with the source's numbered section, such as `E023 §9`. In E010, section numbers 3 to
+16 appear twice, so check both passages.
+
+## Quality of the source links
+
+The ideation files are AI-generated drafts. Many of their outside references survive only as a site
+icon and name, without a link to the page used. Treat every outside fact in them as unverified, and
+find the original page before relying on it.
 
 ## External evidence required
 
 The following evidence is not yet in the source set and must not be inferred:
 
-- verified Quanah population, housing, employment, infrastructure, and service data;
-- applicable Texas and federal legal requirements;
+- verified local population, housing, employment, infrastructure, and service data;
+- applicable state and federal legal requirements;
 - licensing and professional discipline rules;
 - local building, fire, water, wastewater, and occupancy requirements;
 - actual utility capacity and cost;

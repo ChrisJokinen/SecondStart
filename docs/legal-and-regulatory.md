@@ -2,8 +2,9 @@
 
 ## Purpose
 
-SecondStart is not qualified to determine legal status or eligibility on its own. This specification
-defines compliance obligations that require jurisdiction-specific professional review.
+The operator is not qualified to determine legal status or eligibility on its own. This specification
+defines compliance obligations that require jurisdiction-specific professional review. State rules
+belong in a state profile, starting with [Texas](../profiles/texas.md).
 
 ## Entity and nonprofit law
 
@@ -27,7 +28,7 @@ Incorporation does not confer tax exemption or eliminate legal duties.
 
 Any eligibility rule based on criminal history must be reviewed for:
 
-- applicable Texas and federal law;
+- applicable state and federal law;
 - record accuracy;
 - disqualifying offenses;
 - housing and employment screening restrictions;
@@ -39,7 +40,7 @@ Any eligibility rule based on criminal history must be reviewed for:
 - notice and appeal; and
 - proportionality.
 
-SecondStart must distinguish adjudications, pending matters, allegations, and adult or juvenile
+The operator must distinguish adjudications, pending matters, allegations, and adult or juvenile
 records. It must not use a generalized "violent offender" label as a substitute for a
 legally defined criterion.
 
@@ -87,7 +88,7 @@ Professional or trade participation requires review of the responsible licensing
 scope of practice, supervision, reinstatement, continuing education, insurance, and whether
 the person's conviction or license status affects eligibility.
 
-SecondStart must not represent that a participant is licensed or authorized where it lacks
+The operator must not represent that a participant is licensed or authorized where it lacks
 verification.
 
 ## Records and privacy

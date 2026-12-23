@@ -2,7 +2,9 @@
 
 ## Housing model
 
-SecondStart should provide a continuum rather than one permanent housing category:
+The operator chooses a staged, bunkhouse, or partner-provided approach and records why (P004). See
+[blueprint-structure.md](blueprint-structure.md). Whichever is chosen, participants should have a path
+through a range of options rather than one permanent housing category:
 
 - temporary bunkhouse or initial shared accommodation;
 - transitional individual or family rental;
@@ -18,6 +20,9 @@ employment or personal success.
 
 The sources propose an initial 10-bed capacity as an illustrative pilot, followed only when
 verified capacity supports expansion. The exact capacity is not established.
+
+No housing opens until the water supplier and utility confirm in writing a safe, reliable supply
+for the added residents. (SS-HOU-008)
 
 A bunkhouse should include:
 
@@ -64,7 +69,8 @@ Property decisions require licensed professionals and jurisdictional approvals w
 ## Family integration
 
 Family participation must be voluntary and should not become a condition of participant success.
-Family relocation requires an individual plan covering:
+Visits are supported from the start. Help with family moves begins once the participant has stable
+housing and income (P017). It requires an individual plan covering:
 
 - housing and school enrollment;
 - custody and visitation;
@@ -87,7 +93,8 @@ address fire, severe weather, medical crisis, evacuation, contact methods, and r
 
 ## Continuity
 
-Loss of employment or departure from SecondStart must not automatically end lawful occupancy.
+Loss of employment or departure from the program must not automatically end lawful occupancy (P008).
+Operators should plan for beds held by people who have left the program.
 Existing leases and ownership rights remain subject to their separate legal terms.
 
 Each housing arrangement needs an exit plan covering:
