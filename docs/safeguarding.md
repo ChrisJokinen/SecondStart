@@ -67,8 +67,9 @@ Before assigning a shared room, staff review known conflicts, no-contact orders,
 and access needs, and privacy. Rooms are never assigned as punishment. If shared housing is not
 safe for someone, the operator looks for another arrangement.
 
-Whether and how a site houses both men and women, and how it places transgender and nonbinary
-residents safely, is undecided (Q037).
+The program is open to everyone. Shared housing has separate sleeping areas and bathrooms for men and
+women, with private rooms where possible. Transgender and nonbinary residents are placed case by case
+for safety, privacy, and their own preference, under a policy reviewed by counsel (P031).
 
 ## Sex-offense convictions and registration
 

@@ -23,7 +23,7 @@ recorded. "Owner direction" means a working position (P###) has no supporting so
 | SS-PGM-009 | A participant must be able to change goals, decline opportunities, complete the program, or leave without unlawful retaliation. | E023 §1, E023 §14 | Proposed |
 | SS-PGM-010 | Applications must be open to people nearing release, people under supervision, and people who have completed their sentences. | E001 §1, E009 §1 | Proposed |
 | SS-PGM-011 | No placement may be promised until any required parole, probation, court, or registration approval is confirmed in writing. | E009 §5, E009 §9 | Proposed |
-| SS-PGM-012 | A first pilot must not exceed 10 participants, and growth must follow an outside review of results. | E001 §6, E009 §14, E019 §2 | Proposed |
+| SS-PGM-012 | A first pilot must not exceed 10 participants, and growth must wait until the last pilot participant reaches 12 months and an outside interim review finds the pilot safe, lawful, and on budget. | E001 §6, E009 §14, E019 §2 | Proposed |
 | SS-PGM-013 | Admission decisions must be made jointly by at least two trained staff using written criteria and recorded reasons. | E001 §7, E009 §11 | Proposed |
 | SS-PGM-014 | A site must have a board-approved pilot plan whose phases advance only on written evidence, with pause and stop rules set before the first admission. | E022 §13, E027 §2 | Proposed |
 | SS-PGM-015 | Participants must be admitted in small groups, with a board review before admissions continue beyond the first group. | E009 §14, E009 §15 | Proposed |
@@ -57,13 +57,15 @@ recorded. "Owner direction" means a working position (P###) has no supporting so
 | SS-HOU-006 | Loss of program participation must not automatically end a lawful lease or ownership interest. | E023 §14, E027 §5 | Proposed |
 | SS-HOU-007 | The operator must support visits from the start and may assist family moves only after suitable housing is ready and the participant has stable housing and income. | E012 §4, E012 §7, E017 §13 | Proposed |
 | SS-HOU-008 | No operator or partner housing may open until the water supplier and utility confirm in writing a safe, reliable supply for the added residents. | E006 §2, E006 §5, E018 §13 | Proposed |
+| SS-HOU-009 | Operator housing must have trained staff on site day and night for 90 days after opening and after each new arrival group; on-call night cover may follow only with written agreement from a clinician, counsel, and the insurer. | Owner direction | Proposed |
+| SS-HOU-010 | Shared housing must give men and women separate sleeping areas and bathrooms, and place transgender and nonbinary residents case by case for safety, privacy, and preference under a policy reviewed by counsel. | E019 §8 | Proposed |
 
 ## Healthcare
 
 | ID | Requirement | Evidence | Status |
 | --- | --- | --- | --- |
 | SS-HLT-001 | The operator must coordinate access to outside providers, including medication continuity, and must not deliver clinical care itself. | E015 §1, E015 §3, E016 §2 | Proposed |
-| SS-HLT-002 | The operator must keep naloxone and trained staff on site and maintain an overdose response procedure. | E015 §5, E016 §6 | Proposed |
+| SS-HLT-002 | The operator must keep naloxone on site, have trained staff available as SS-HOU-009 requires, and maintain an overdose response procedure. | E015 §5, E016 §6 | Proposed |
 | SS-HLT-003 | Each participant who wants help must have a care plan before arrival covering medication supply, receiving prescriber, pharmacy, records, and first appointments, and staff must confirm that care actually began. | E015 §1, E015 §3, E016 §3, E016 §13 | Proposed |
 | SS-HLT-004 | Participants must choose their own providers and control their own medication; staff must not hold, administer, or change it. | E015 §2, E015 §3, E016 §2 | Proposed |
 | SS-HLT-005 | Treatment or abstinence must not be a blanket condition of housing, work, or participation, and a relapse or health crisis must not automatically end any of them. | E015 §4, E015 §5, E016 §6, E016 §14 | Proposed |
@@ -71,7 +73,7 @@ recorded. "Owner direction" means a working position (P###) has no supporting so
 | SS-HLT-007 | Health information must not be used to decide admission or advancement, or be given to the community panel, employers, or housing staff beyond an agreed accommodation. | E015 §15, E016 §15 | Proposed |
 | SS-HLT-008 | The operator must not provide personal care, medication assistance, or continuous residential support without confirming state licensing rules. | E015 §7, E020 §8 | Proposed |
 | SS-HLT-009 | Written provider agreements must set services, capacity, payment, privacy, emergency escalation, and continuity before the first admission. | E015 §16 | Proposed |
-| SS-HLT-010 | Help with uncovered health costs must follow written limits and review, and be paid directly to the provider. | E016 §8 | Proposed |
+| SS-HLT-010 | Help with uncovered health costs must come from a separate fund with a yearly limit per person, put urgent medication and care needed to work first, allow review of refusals, and be paid directly to the provider. | E016 §8 | Proposed |
 
 ## Safeguarding
 

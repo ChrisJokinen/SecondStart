@@ -18,7 +18,7 @@ Each phase ends at a gate. A gate is passed only on written evidence, never beca
 | 2. Set-up | Form the nonprofit and board; engage counsel, reviewer, and evaluator; choose a housing approach; price the budget | Budget tests below are met | Board |
 | 3. Readiness | Sign agreements, hire and train, set up housing if used, rehearse emergencies | Launch checks L1 to L10 pass | Board, after the outside reviewer confirms the evidence is complete |
 | 4. First admissions | Admit a first group of up to three people | No unresolved serious safety, rights, or cash problem | Board |
-| 5. Full pilot | Admit in small groups, up to 10 in total | Last participant reaches 24 months, or the pilot stops | Board |
+| 5. Full pilot | Admit in small groups, up to 10 in total | Last participant reaches 24 months, or the pilot stops; interim review at 12 months | Board |
 | 6. Review | Outside evaluation and public report | Grow, continue at the same size, change, or close | Board, after outside review |
 
 No property is bought during phase 1. The [launch checks](blueprint-structure.md#launch-checks) that
@@ -31,8 +31,10 @@ Follow-up runs for 24 months from each person's admission, so the last admission
 > Final results = month of last admission + 24 months, plus time to analyze and report.
 
 If admissions are spread over 12 months, the last results arrive about three years after opening.
-Growth waits for an outside review (SS-PGM-012). Whether an earlier interim review could be enough is
-undecided (Q041).
+
+A site may grow modestly before then, once the last pilot participant reaches 12 months. An outside
+interim review must first find the pilot safe, lawful, and on budget, and the operator must hold six
+months of cash (P030). The full 24-month results are still published.
 
 ## Staffing
 
@@ -62,13 +64,16 @@ Combined roles must still satisfy these rules:
 
 ### Night and weekend cover
 
-Housing requires naloxone and trained staff on site (SS-HLT-002). If that means one awake or
-sleeping-in worker at all times, the post covers 168 hours a week. At 40 hours per worker, that is
-4.2 full-time workers before leave, sickness, or training.
+Operator housing has trained staff on site day and night for 90 days after opening and after each
+new arrival group. On-call night cover may follow only if a clinician, counsel, and the insurer agree
+in writing (P029).
 
-For 10 residents, this could be the largest cost in the budget. The alternatives, such as on-call
-staff with trained residents, need clinical, legal, and insurance advice. The operator must settle
-this before pricing the bunkhouse approach (Q040).
+One post covers 168 hours a week. At 40 hours per worker, that is 4.2 full-time workers before
+leave, sickness, or training. For 10 residents, this could be the largest cost in the budget.
+
+The timing of admissions matters. If groups arrive less than 90 days apart, full cover never lapses
+until 90 days after the last group. Budget for full cover throughout admissions, and count savings
+from on-call cover only after the written agreements exist.
 
 ## Budget
 
@@ -82,7 +87,7 @@ this before pricing the bunkhouse approach (Q040).
 | Staff pay, payroll taxes, benefits, cover | Hiring | Yes | Local wage data |
 | Participant wages for any operator work | — | Yes | Local wage data |
 | Training and education | Materials | Yes | Provider quotes |
-| Health coordination and assistance fund | — | Yes | Provider agreements; Q038 |
+| Health coordination and assistance fund | — | Yes | Provider agreements; yearly limit per person (P032) |
 | Transport | Vehicle | Yes | Vehicle, fuel, and insurance quotes |
 | Insurance | Deposits | Yes | Broker quotes for the real activities |
 | Outside reviewer and evaluator | Set-up | Yes | Contracts |
@@ -137,7 +142,7 @@ The plan fails if any scenario uses the closure fund for anything but closure.
 ## Recommended approach
 
 Start with the **staged approach**: services for people who already have lawful housing, then add
-housing once its checks pass. It removes the night-cover cost and lowers the closure fund. It also
+housing once its checks pass. It avoids the night-cover cost at first and lowers the closure fund. It also
 tests admissions, healthcare, and employment before the operator becomes responsible for a building.
 
 Its drawback is serious: it cannot help people with nowhere to live, who may need the program most.

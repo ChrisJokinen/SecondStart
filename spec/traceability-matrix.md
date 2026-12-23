@@ -17,7 +17,7 @@ Decisions (D###) are areas awaiting approval, not approved decisions. Run
 | SS-PGM-009 | P008, P022 | A001 | D001 | Q001, Q006 | G002 |
 | SS-PGM-010 | P007 | A006 | D001, D003 | Q003 | — |
 | SS-PGM-011 | P007 | A006 | D003, D009 | Q003, Q008 | G006 |
-| SS-PGM-012 | P013 | A005 | D001, D002 | Q005 | G001 |
+| SS-PGM-012 | P013, P030 | A005 | D001, D002 | Q005, Q041 | G001 |
 | SS-PGM-013 | P023 | A003 | D003 | Q003 | G006 |
 | SS-PGM-014 | P013 | A005 | D001 | Q005, Q026, Q041 | G001, G020 |
 | SS-PGM-015 | P013 | A005 | D001 | Q005 | G001 |
@@ -41,6 +41,8 @@ Decisions (D###) are areas awaiting approval, not approved decisions. Run
 | SS-HOU-006 | P008 | A001 | D002 | Q015 | G002 |
 | SS-HOU-007 | P017 | A002 | D001, D002 | Q017 | G002 |
 | SS-HOU-008 | P013 | A005 | D002 | Q005, Q014 | G001, G010 |
+| SS-HOU-009 | P029 | A005 | D002, D004 | Q040 | G020 |
+| SS-HOU-010 | P031 | A006 | D002, D003 | Q037 | G017 |
 | SS-HLT-001 | P014 | A003 | D004 | Q021 | G017 |
 | SS-HLT-002 | P014 | A003 | D004 | Q021 | G017 |
 | SS-HLT-003 | P014 | A002 | D004 | Q021 | G017 |
@@ -50,7 +52,7 @@ Decisions (D###) are areas awaiting approval, not approved decisions. Run
 | SS-HLT-007 | P014 | A007 | D004 | Q021 | G007, G017 |
 | SS-HLT-008 | P014 | A006 | D009 | Q030 | G017 |
 | SS-HLT-009 | P014 | A005 | D004 | Q029 | G017 |
-| SS-HLT-010 | P010 | A007 | D005 | Q038 | G017 |
+| SS-HLT-010 | P010, P032 | A007 | D005 | Q038 | G017 |
 | SS-SAF-001 | — | A007 | D004 | Q036 | G017 |
 | SS-SAF-002 | — | A006 | D004, D009 | Q036 | G017 |
 | SS-SAF-003 | — | A007 | D004 | Q012 | G017 |

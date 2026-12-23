@@ -47,6 +47,10 @@ P020, P025, and P026 were revised the same day after a second round of questions
 | P026 | The outside reviewer may overturn a panel veto only when it rests on a prohibited reason or the panel broke its required process. | D003, D004, D008 | Q011 |
 | P027 | If no alternative site exists, a person declined by a panel is still offered non-residential services and referrals. | D003, D008 | Q011 |
 | P028 | Before the first admission, 12 months of operating costs are covered by signed, usable commitments, in addition to the closure fund and cash reserve. Participant earnings, business income, and expected benefits do not count. | D005 | Q025 |
+| P029 | Operator housing has trained staff on site day and night for the first 90 days after opening and after each new arrival group. On-call night cover may follow only if a clinician, counsel, and the insurer agree in writing. | D002, D004 | Q040 |
+| P030 | A site may grow modestly once the last pilot participant reaches 12 months, if an outside interim review finds the pilot safe, lawful, and on budget and six months of cash is held. Full 24-month results are still published. | D001, D010 | Q041 |
+| P031 | The program is open to everyone. Shared housing has separate sleeping areas and bathrooms for men and women, with private rooms where possible. Transgender and nonbinary residents are placed case by case for safety, privacy, and their own preference, under a policy reviewed by counsel. | D002, D003 | Q037 |
+| P032 | A separate health assistance fund has a yearly limit per person, set by the board from local prices. Urgent medication and care needed to work come first, and a refusal can go to the outside reviewer. | D004, D005 | Q038 |
 
 ### Figures that are proposals, not findings
 
@@ -58,6 +62,7 @@ P020, P025, and P026 were revised the same day after a second round of questions
 - **90 days (P020)** has no source. E027 §5 asks for a minimum transition period where feasible.
 - **24 months (P019)** is the point at which the pilot is judged. E022 §11 also lists 36 and 60
   months, which are optional here. See G019.
+- **90 days of on-site cover (P029)** and **12 months before growth (P030)** have no source.
 - **10 participants (P013)** matches the illustrative first stage in E001 §6 and E019 §2.
 
 Positions that depart from the sources or carry high legal risk are listed in

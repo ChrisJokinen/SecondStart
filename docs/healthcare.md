@@ -11,7 +11,7 @@ proposed. Requirements are SS-HLT-001 to SS-HLT-010 in
 | Arrange appointments and transport | Diagnose, prescribe, or treat |
 | Help with insurance and benefit applications | Promise that someone will qualify |
 | Provide a private room for telehealth | Sit in on appointments uninvited |
-| Keep naloxone and trained staff on site | Run its own crisis or medical team |
+| Keep naloxone on site, with trained staff cover (P029) | Run its own crisis or medical team |
 | Keep a directory of providers | Require a particular provider |
 | Hold what a participant agrees to share | Keep copies of medical records |
 
@@ -80,9 +80,10 @@ provider or more suitable housing, and does not treat the person as having faile
 
 ## Paying for care
 
-The budget includes transport, coordination, and a limited fund for costs insurance does not cover,
-with written limits and review. Approved costs are paid directly to the provider. The amount and
-the source of money are undecided (Q038).
+The budget includes transport, coordination, and a separate fund for costs insurance does not cover
+(P032). The board sets a yearly limit per person from local prices. Urgent medication and care needed
+to work come first. Approved costs are paid directly to the provider, and a person can ask the
+outside reviewer to look at a refusal. Staff handling requests see only the health details needed.
 
 ## Needed before launch
 

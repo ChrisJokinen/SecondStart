@@ -72,11 +72,11 @@ These can rule out a location, so settle them before spending on anything else:
 | Q034 | What notice and continuity periods apply to closure or restructuring? | Direction set | P020 | Operator board | Exit |
 | Q035 | Who may receive properties or businesses after closure or restructuring? | Direction set | P021 | Operator board | Assets |
 | Q036 | Who must report suspected abuse in each state, to whom, and by when, and which roles need background checks? | Open | — | State counsel | Safeguarding |
-| Q037 | Will a site house both men and women, and how will it place transgender and nonbinary residents safely? | Open | — | Operator board, with legal advice | Safeguarding, housing |
-| Q038 | What fund covers health costs that insurance does not, and with what limits? | Open | — | Operator board | Healthcare, finance |
+| Q037 | Will a site house both men and women, and how will it place transgender and nonbinary residents safely? | Direction set | P031 | Operator board, with legal advice | Safeguarding, housing |
+| Q038 | What fund covers health costs that insurance does not, and with what limits? | Direction set | P032 | Operator board | Healthcare, finance |
 | Q039 | What fire, ambulance, and emergency department response is good enough to open a site? | Open | — | Operator, with local officials | Healthcare, infrastructure |
-| Q040 | Must a trained worker be on site day and night in operator housing, or is on-call cover with trained residents acceptable? | Open | — | Operator board, with clinical, legal, and insurance advice | Staffing, healthcare, finance |
-| Q041 | May growth follow an interim outside review, or must it wait for full 24-month results? | Open | — | Operator board, with outside evaluator | Program model, evaluation |
+| Q040 | Must a trained worker be on site day and night in operator housing, or is on-call cover with trained residents acceptable? | Direction set | P029 | Operator board, with clinical, legal, and insurance advice | Staffing, healthcare, finance |
+| Q041 | May growth follow an interim outside review, or must it wait for full 24-month results? | Direction set | P030 | Operator board, with outside evaluator | Program model, evaluation |
 
 ## Resolution rule
 
