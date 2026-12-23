@@ -46,6 +46,7 @@ P020, P025, and P026 were revised the same day after a second round of questions
 | P025 | From day one, two people approve spending above $5,000 and the board approves spending above $25,000. The board reviews these amounts with the first budget. Any insider deal needs board approval without the insider voting. | D005 | Q024 |
 | P026 | The outside reviewer may overturn a panel veto only when it rests on a prohibited reason or the panel broke its required process. | D003, D004, D008 | Q011 |
 | P027 | If no alternative site exists, a person declined by a panel is still offered non-residential services and referrals. | D003, D008 | Q011 |
+| P028 | Before the first admission, 12 months of operating costs are covered by signed, usable commitments, in addition to the closure fund and cash reserve. Participant earnings, business income, and expected benefits do not count. | D005 | Q025 |
 
 ### Figures that are proposals, not findings
 

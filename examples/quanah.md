@@ -31,7 +31,7 @@ For scale, a 10-person pilot would equal roughly 0.5% of the reported population
 | L4 Parole placement | **Failed until answered** | Ask how placement outside the legal county of residence is approved | TDCJ Parole Division |
 | L5 Healthcare access | Not started | Confirm services, new-patient capacity, and travel needs | Hospital district; Helen Farabee Centers |
 | L6 Paid work | Not started | Survey employers for real openings | Employers; Chamber; Workforce Solutions North Texas |
-| L7 Funding | Not started | Calculate closure cost and three months of operating cost | Operator |
+| L7 Funding | Not started | Price the [pilot plan](../docs/pilot-plan.md) with local quotes | Operator |
 | L8 Independent oversight | Not started | Identify a reviewer from outside the community | Operator board |
 | L9 Legal review | Not started | Engage Texas counsel | Operator |
 | L10 Safeguarding | Not started | Confirm Texas reporting duties and local contacts | Texas counsel; police; sheriff; school district |

@@ -25,6 +25,8 @@ recorded. "Owner direction" means a working position (P###) has no supporting so
 | SS-PGM-011 | No placement may be promised until any required parole, probation, court, or registration approval is confirmed in writing. | E009 §5, E009 §9 | Proposed |
 | SS-PGM-012 | A first pilot must not exceed 10 participants, and growth must follow an outside review of results. | E001 §6, E009 §14, E019 §2 | Proposed |
 | SS-PGM-013 | Admission decisions must be made jointly by at least two trained staff using written criteria and recorded reasons. | E001 §7, E009 §11 | Proposed |
+| SS-PGM-014 | A site must have a board-approved pilot plan whose phases advance only on written evidence, with pause and stop rules set before the first admission. | E022 §13, E027 §2 | Proposed |
+| SS-PGM-015 | Participants must be admitted in small groups, with a board review before admissions continue beyond the first group. | E009 §14, E009 §15 | Proposed |
 
 ## Eligibility and rights
 
@@ -131,6 +133,7 @@ recorded. "Owner direction" means a working position (P###) has no supporting so
 | SS-FIN-005 | Board reserves and warning thresholds must be established before operations. | E013 §5, E027 §2 | Proposed |
 | SS-FIN-006 | Before the first admission, the operator must hold a protected fund covering its calculated closure cost plus three months of operating costs in unrestricted cash. | E014 §9, E027 §16 | Proposed |
 | SS-FIN-007 | Growth beyond the approved pilot must not begin until the operator holds six months of operating costs in unrestricted cash as well as the closure fund. | E013 §5, E014 §9 | Proposed |
+| SS-FIN-008 | Before the first admission, 12 months of operating costs must be covered by signed, usable commitments that do not count participant earnings, business income, or expected benefits. | E014 §17 | Proposed |
 
 ## Community, legal, and evaluation
 

@@ -31,7 +31,7 @@ a source document proposes or mentions it.
 | E024 | `Personal financial independence.md` | Banking, wages, savings, debt, benefits, and financial education |
 | E025 | `Professional reentry and licensing.md` | Professional qualifications, licensing, supervised practice, and liability |
 | E026 | `Professional reentry concerns.md` | Licensing barriers, employer concerns, professional identity, and reentry |
-| E027 | `Failure and exit planning,md` | Failure stages, continuity, participant protection, property, and closure |
+| E027 | `Failure and exit planning.md` | Failure stages, continuity, participant protection, property, and closure |
 | E028 | `Education and vocational training.md` | Foundational education, vocational pathways, apprenticeships, and education partners |
 
 E028 was added after the others because the file was missing from the first version of this

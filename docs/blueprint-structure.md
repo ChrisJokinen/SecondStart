@@ -52,7 +52,7 @@ person who confirmed it. An unanswered check counts as failed.
 | L4 Parole placement | Any applicant under supervision | State process documented; written approval for each person before any placement promise | SS-PGM-011 |
 | L5 Healthcare access | All | Signed provider agreements for the expected number of participants; naloxone, training, and emergency procedures in place | SS-HLT-002, SS-HLT-006, SS-HLT-009 |
 | L6 Paid work | All | Employers or operator roles confirmed in writing | SS-WRK-009 |
-| L7 Funding | All | Protected closure fund plus three months of unrestricted operating cash | SS-FIN-006 |
+| L7 Funding | All | Protected closure fund plus three months of unrestricted operating cash; first 12 months of costs committed | SS-FIN-006, SS-FIN-008 |
 | L8 Independent oversight | All | Outside reviewer engaged with protected funding | SS-RGT-010 |
 | L9 Legal review | All | State counsel has reviewed eligibility, community veto, employment, and housing terms | SS-LGL-001 |
 | L10 Safeguarding | All | Approved policy, named lead and deputy, staff training, and confirmed state reporting rules | SS-SAF-001, SS-SAF-002 |

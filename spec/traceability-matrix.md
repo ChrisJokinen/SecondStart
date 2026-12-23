@@ -19,6 +19,8 @@ Decisions (D###) are areas awaiting approval, not approved decisions. Run
 | SS-PGM-011 | P007 | A006 | D003, D009 | Q003, Q008 | G006 |
 | SS-PGM-012 | P013 | A005 | D001, D002 | Q005 | G001 |
 | SS-PGM-013 | P023 | A003 | D003 | Q003 | G006 |
+| SS-PGM-014 | P013 | A005 | D001 | Q005, Q026, Q041 | G001, G020 |
+| SS-PGM-015 | P013 | A005 | D001 | Q005 | G001 |
 | SS-RGT-001 | P005 | A006 | D003 | Q008, Q010, Q011 | G006 |
 | SS-RGT-002 | P005 | A006 | D003 | Q010 | G006, G016 |
 | SS-RGT-003 | — | A006 | D003 | Q011 | G006 |
@@ -90,6 +92,7 @@ Decisions (D###) are areas awaiting approval, not approved decisions. Run
 | SS-FIN-005 | P012 | A005 | D005 | Q026 | G014 |
 | SS-FIN-006 | P012, P020 | A005 | D005 | Q025, Q026 | G014, G015 |
 | SS-FIN-007 | P012 | A005 | D005 | Q025, Q026 | G014 |
+| SS-FIN-008 | P028 | A005 | D005 | Q025 | G014, G020 |
 | SS-COM-001 | P016 | A005 | D008 | Q028, Q029 | G010 |
 | SS-COM-002 | — | A007 | D008 | Q028 | G010 |
 | SS-COM-003 | P016 | A005 | D008 | Q028 | G012 |

@@ -60,7 +60,7 @@ These can rule out a location, so settle them before spending on anything else:
 | Q022 | What market and cost evidence validates each proposed business? | Direction set | P015 | Operator | Business |
 | Q023 | What entity structure, board composition, and committee authority are approved? | Direction set | P018 | Operator board | Governance |
 | Q024 | What spending, procurement, and conflict thresholds apply? | Direction set | P025 | Operator board | Governance |
-| Q025 | What funding sources, restrictions, reserves, and financial controls are available? | Direction set | P012 | Operator | Finance |
+| Q025 | What funding sources, restrictions, reserves, and financial controls are available? | Direction set | P012, P028 | Operator | Finance |
 | Q026 | What reserve or warning thresholds trigger corrective action or closure? | Direction set | P012 | Operator board | Risk |
 | Q027 | What wages and benefit terms reflect actual market and labor costs? | Open | — | Operator | Workforce |
 | Q028 | What community baseline and advisory process is required before launch? | Direction set | P016 | Operator board | Community |
@@ -75,6 +75,8 @@ These can rule out a location, so settle them before spending on anything else:
 | Q037 | Will a site house both men and women, and how will it place transgender and nonbinary residents safely? | Open | — | Operator board, with legal advice | Safeguarding, housing |
 | Q038 | What fund covers health costs that insurance does not, and with what limits? | Open | — | Operator board | Healthcare, finance |
 | Q039 | What fire, ambulance, and emergency department response is good enough to open a site? | Open | — | Operator, with local officials | Healthcare, infrastructure |
+| Q040 | Must a trained worker be on site day and night in operator housing, or is on-call cover with trained residents acceptable? | Open | — | Operator board, with clinical, legal, and insurance advice | Staffing, healthcare, finance |
+| Q041 | May growth follow an interim outside review, or must it wait for full 24-month results? | Open | — | Operator board, with outside evaluator | Program model, evaluation |
 
 ## Resolution rule
 

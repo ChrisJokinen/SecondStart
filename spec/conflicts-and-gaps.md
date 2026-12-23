@@ -23,6 +23,7 @@
 | G017 | Healthcare, infrastructure, and safeguarding now have draft specifications, but no qualified professional has reviewed them. | Errors in emergency, reporting, or building rules could cause serious harm. | Obtain clinical, legal, and engineering review before any pilot, and settle Q036 to Q039. |
 | G018 | P025 sets dollar limits before any operator has a budget. E021 §20 says thresholds should follow the first budget. | Limits may be too tight or too loose at first. | The board reviews them when it approves the first budget. |
 | G019 | P019 judges the pilot at 24 months. Check-ins at 36 and 60 months, listed in E022 §11, are optional. | Later setbacks may be missed if longer follow-up is not funded. | State in every report whether longer follow-up took place. |
+| G020 | The [pilot plan](../docs/pilot-plan.md) has no dollar amounts, and its staffing pattern, group size, and pause rules are proposals. | Nobody can yet say whether a 10-person pilot is affordable, and constant on-site cover may cost more than expected. | Price the plan with local quotes, with and without housing, and settle Q040. |
 
 ## Major evidence gaps
 
@@ -42,8 +43,8 @@
 - no written asset and exit agreements;
 - no external validation of the original source material.
 
-## Source integrity issue
+## Source integrity
 
-`ideation/Failure and exit planning,md` uses a comma before `md`. The file content is inventoried
-as [E027](evidence-register.md); a filename correction should be treated as documentation
-maintenance and require review so existing links do not break.
+The source for [E027](evidence-register.md) was supplied as `Failure and exit planning,md`, with a
+comma before `md`. It was renamed to `Failure and exit planning.md` on 2026-12-22 with the project
+owner's approval. Its content is unchanged.

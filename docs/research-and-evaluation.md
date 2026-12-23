@@ -86,8 +86,8 @@ Measures should separate:
 - and attributable impact.
 
 The pilot follows consenting participants for 24 months. Brief check-ins at 36 and 60 months are
-optional and need separate consent and funding (P019, G019). No comparison method is established, because a pilot of up to 10 people is too
-small to support one.
+optional and need separate consent and funding (P019, G019). No comparison method is established,
+because a pilot of up to 10 people is too small to support one.
 
 Examples of data points include housing tenure, wage and employment status, credential completion,
 business survival, debt and savings, schooling, healthcare continuity, participant complaints,

@@ -24,6 +24,7 @@ the project owner's direction, not approved policy.
 
 - [Specification index](docs/specification-index.md)
 - [Blueprint structure](docs/blueprint-structure.md)
+- [Pilot plan](docs/pilot-plan.md)
 - [Texas state profile](profiles/texas.md)
 - [Quanah local example](examples/quanah.md)
 - [Program model](docs/program-model.md)

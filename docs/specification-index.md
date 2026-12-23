@@ -17,6 +17,7 @@ No status in this set should be upgraded to Established merely because the sourc
 | Domain | Canonical specification | Key source areas |
 | --- | --- | --- |
 | Structure | [Blueprint structure](blueprint-structure.md) | layers, roles, housing approaches, launch checks |
+| Pilot plan | [Pilot plan](pilot-plan.md) | phases, staffing, budget, pause and stop rules |
 | Program model | [Program model](program-model.md) | recruitment, eligibility, assessment, development tracks |
 | Governance | [Governance and accountability](governance-and-accountability.md) | board, entities, controls, conflicts, oversight |
 | Participant rights | [Participant rights and safety](participant-rights-and-safety.md) | consent, due process, privacy, complaints, exploitation |
