@@ -10,7 +10,10 @@ Everything here is proposed; see [decisions.md](decisions.md) for the working po
 | --- | --- | --- |
 | Core | Principles and requirements that apply at any US site, plus federal-level topics | [docs/](.) and [spec/](../spec/requirements.md) |
 | State profile | State law, agencies, and parole rules that an operator must resolve | [profiles/texas.md](../profiles/texas.md) |
-| Local example | Facts, institutions, and launch checks for one community | [examples/quanah.md](../examples/quanah.md) |
+| Local example | Facts, institutions, and launch checks for one community, as an illustration only | [examples/quanah.md](../examples/quanah.md) |
+
+Quanah is an example only. No site is planned or proposed there. An operator would complete its own
+local version for whichever community it is considering.
 
 The core must not contain state-specific or town-specific facts. A profile or example may add
 stricter rules, but may not weaken a core participant protection. (P001, P002)

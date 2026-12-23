@@ -4,6 +4,9 @@
 > authoritative project policy. Statements in these files are proposals unless independently
 > confirmed through an approved decision record.
 
+> **Quanah is an example only.** Several source files describe a Quanah pilot as if it were planned.
+> It is not: no site is planned or proposed there. Read those passages as illustrations.
+
 ## Source documents
 
 | Source | Primary subject |

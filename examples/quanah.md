@@ -1,9 +1,12 @@
 # Local example: Quanah, Texas
 
+> **Example only.** No site is planned or proposed in Quanah. No city, county, business, or other
+> local body has endorsed, agreed to, or been asked to take part in this project.
+
 This worked example applies the [blueprint](../docs/blueprint-structure.md) and the
-[Texas profile](../profiles/texas.md) to one town. **It is an illustration, not a commitment to
-operate in Quanah, and no local body has endorsed it.** Facts come from the ideation documents and
-have not been independently verified.
+[Texas profile](../profiles/texas.md) to one town. It shows what an operator would need to find
+out for any community. Facts come from the ideation documents and have not been independently
+verified. Naming an institution does not mean it is involved.
 
 ## Reported local facts
 
@@ -22,6 +25,9 @@ have not been independently verified.
 For scale, a 10-person pilot would equal roughly 0.5% of the reported population.
 
 ## Launch checks applied
+
+This table shows how the checks would look for this example. "Next step" means what an operator
+would do, not work under way.
 
 | Check | Current state | Next step | Who can answer |
 | --- | --- | --- | --- |

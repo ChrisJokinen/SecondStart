@@ -1,7 +1,10 @@
-# To do: Quanah letters
+# To do: example inquiry letters
 
-Two letters to send before spending anything on a Quanah site. The answers decide launch checks L2
-and L4 in [the Quanah example](../examples/quanah.md). Neither letter has been drafted or sent.
+> **Quanah is an example only.** No site is planned or proposed there. These letters would fill in
+> the worked example, and an operator can adapt the questions for any community.
+
+The answers would fill in launch checks L2 and L4 in
+[the Quanah example](../examples/quanah.md). Neither letter has been drafted or sent.
 
 ## Letter 1: Water
 
@@ -9,8 +12,8 @@ and L4 in [the Quanah example](../examples/quanah.md). Neither letter has been d
 - [ ] Write and send the letter to both, asking for written answers
 - [ ] Record the answers, who gave them, and the date in the Quanah example
 
-Say in the letter: this is an early inquiry about a possible site for up to 10 people, with no
-property chosen and no commitment made.
+Say in the letter: this is research for a published blueprint that uses Quanah as an example. No site
+is planned or proposed there. The questions assume an imagined program of up to 10 people.
 
 Questions (the first seven are from E006 §5):
 
@@ -23,7 +26,7 @@ Questions (the first seven are from E006 §5):
 7. Can the system support 10 more people and the required fire flow during a drought?
 8. Is there spare wastewater capacity, including in the sewer lines and lift stations?
 9. Are there connection fees, capacity charges, or limits on new connections?
-10. Would you confirm available capacity in writing for a specific address later on?
+10. Would you normally confirm available capacity in writing for a specific address if asked?
 
 ## Letter 2: Parole placement
 
@@ -32,8 +35,9 @@ Questions (the first seven are from E006 §5):
 - [ ] Record the answers, who gave them, and the date in the [Texas profile](../profiles/texas.md)
       and the Quanah example
 
-Say in the letter: the program would be voluntary, run by an independent nonprofit, and would take
-no more than 10 people at first. Do not name any applicant.
+Say in the letter: this is research for a published blueprint, with Quanah as the example and no site
+planned. It assumes a voluntary program of up to 10 people, run by an independent nonprofit. There
+are no applicants.
 
 Questions:
 
@@ -51,4 +55,4 @@ Questions:
 ## When the answers arrive
 
 - [ ] Update L2 and L4. An unclear or missing answer still counts as failed
-- [ ] If either answer rules out Quanah, look at another site or a different housing approach
+- [ ] If either answer would rule out a site, say so in the example, since it shows how the checks work

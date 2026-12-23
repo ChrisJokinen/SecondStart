@@ -36,7 +36,7 @@ No status in this set should be upgraded to Established merely because the sourc
 ## Profiles and examples
 
 - [Texas state profile](../profiles/texas.md)
-- [Quanah local example](../examples/quanah.md)
+- [Quanah local example](../examples/quanah.md), an illustration only; no site is planned there
 
 The safeguarding, healthcare, and infrastructure drafts still need professional review (G017).
 

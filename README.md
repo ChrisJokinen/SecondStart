@@ -3,6 +3,11 @@
 SecondStart is a proposed, location-neutral blueprint for a voluntary reentry and
 community-development program in the United States. Independent local operators would run any site.
 Texas is the first state profile, and Quanah, Texas is the worked local example.
+
+> **Quanah is an example only.** It shows how the blueprint would be applied to a real town. No site
+> is planned or proposed there, and no Quanah or Hardeman County body has endorsed, agreed to, or
+> been asked to take part in this project.
+
 This repository separates source ideation from independently organized specifications and does not
 represent the source documents as approved policy.
 
@@ -25,9 +30,9 @@ the project owner's direction, not approved policy.
 - [Specification index](docs/specification-index.md)
 - [Blueprint structure](docs/blueprint-structure.md)
 - [Pilot plan](docs/pilot-plan.md)
-- [To do: Quanah letters](docs/todo.md)
+- [To do: example inquiry letters](docs/todo.md)
 - [Texas state profile](profiles/texas.md)
-- [Quanah local example](examples/quanah.md)
+- [Quanah local example](examples/quanah.md) (illustration only)
 - [Program model](docs/program-model.md)
 - [Governance and accountability](docs/governance-and-accountability.md)
 - [Participant rights and safety](docs/participant-rights-and-safety.md)

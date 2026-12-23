@@ -19,7 +19,7 @@ P020, P025, and P026 were revised the same day after a second round of questions
 
 | ID | Position | Decision area | Questions |
 | --- | --- | --- | --- |
-| P001 | SecondStart is a location-neutral model with Quanah, Texas as a detailed worked example. | D001 | Q008 |
+| P001 | SecondStart is a location-neutral model with Quanah, Texas as a detailed worked example only; no site is planned or proposed there. | D001 | Q008 |
 | P002 | The model has a US core, state profiles (Texas first), and local examples (Quanah first). | D001, D009 | Q008 |
 | P003 | SecondStart is a blueprint. A separate local organization runs any pilot and holds its own money, property, and liability. | D001, D005 | Q023 |
 | P004 | The operator chooses among three housing approaches: staged, bunkhouse from day one, or partner-provided. | D002 | Q005, Q014 |
