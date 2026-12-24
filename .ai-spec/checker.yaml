@@ -1,5 +1,6 @@
 # SecondStart's live configuration for ai-spec-check, run in CI by .github/workflows/spec-check.yml.
-# Copied from examples/checker/secondstart.yaml in https://github.com/ChrisJokinen/ai-framework at 1deacc3.
+# Copied from examples/checker/secondstart.yaml in https://github.com/ChrisJokinen/ai-framework at v0.1.0.
+# One line differs: registered_files uses ideation/**/* so that files in subfolders are checked too.
 version: "0.1"
 sets:
   requirements:
@@ -55,7 +56,7 @@ coverage:
     with: Positions
     where: {field: Evidence, values: [Owner direction]}
 registered_files:
-  - {files: [ideation/*], exclude: [ideation/README.md, ideation/.gitkeep], in: evidence, field: Source}
+  - {files: ["ideation/**/*"], exclude: [ideation/README.md, ideation/.gitkeep], in: evidence, field: Source}
 numbered_sections:
   - set: evidence
     field: Source
