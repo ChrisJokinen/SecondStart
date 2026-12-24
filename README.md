@@ -73,12 +73,13 @@ working position.
 that CI uses, preferably in a virtual environment:
 
 ```bash
-python3 -m pip install "git+https://github.com/ChrisJokinen/ai-framework@1deacc374087317471a130e4d9d5f20abcc6e825"
+python3 -m pip install "git+https://github.com/ChrisJokinen/ai-framework@v0.1.0"
 ```
 
 With `--strict`, warnings also fail the check unless `accepted_warnings` in the configuration lists
-them with a reason. The accepted ones are citations of section numbers that appear twice in a source.
-The [evidence register](spec/evidence-register.md) lists the repeated numbers.
+them with a reason. The accepted ones are four existing citations of section numbers that appear twice
+in a source. A new citation of a repeated number fails the check. The
+[evidence register](spec/evidence-register.md) lists the repeated numbers.
 
 Passing means the records are consistent. It does not mean that a requirement is right or that its
 evidence supports it.

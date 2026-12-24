@@ -20,7 +20,7 @@ jobs:
           python-version: "3.12"
       - name: SecondStart checker
         run: python3 scripts/check_spec.py
-      # Pinned to a commit because AI Framework has no release tag yet.
+      # v0.1.0, pinned by commit so that a moved tag cannot change what runs.
       - name: Install ai-spec-check
         run: python3 -m pip install "git+https://github.com/ChrisJokinen/ai-framework@1deacc374087317471a130e4d9d5f20abcc6e825"
       - name: AI Framework checker
