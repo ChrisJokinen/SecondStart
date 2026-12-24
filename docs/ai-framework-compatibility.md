@@ -8,7 +8,7 @@ framework product.
 
 AI Framework was reviewed as the repository in `ChrisJokinen/ai-framework`; OpenApprentice was
 reviewed as an applied example and not modified. Statements about the validator, CLI, and tests
-describe AI Framework v0.1.0 (commit `1deacc3`), the version that SecondStart's CI installs.
+describe AI Framework v0.2.0 (commit `84b9866`), the version that SecondStart's CI installs.
 
 ## What AI Framework already supports
 
@@ -32,8 +32,10 @@ Apart from `ai-spec-check`, these are architectural and documentation capabiliti
 README states that no runtime, repository analyzer, or agent integration is shipped yet.
 
 `ai-spec-check` checks only structure: IDs, references, field values, file registration, citations
-of numbered sections, coverage, and links. Passing does not mean that a requirement is right or that
-its evidence supports it. The tool and its configuration format are provisional and may change.
+of numbered sections, coverage, and links. It can also compare the record version that a reference
+names with the current one, but SecondStart's records do not state versions. Passing does not mean
+that a requirement is right or that its evidence supports it. The tool and its configuration format
+are provisional and may change.
 
 ## What AI Framework is missing
 
