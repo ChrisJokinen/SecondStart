@@ -56,8 +56,31 @@ the project owner's direction, not approved policy.
 
 ## Checking changes
 
-Run `python3 scripts/check_spec.py` after editing. It needs only Python 3 and reports undefined IDs,
-evidence sections that do not exist, and broken links.
+Run both checkers from the repository root after editing. CI runs them on every pull request and on
+pushes to `main`.
+
+```bash
+python3 scripts/check_spec.py
+ai-spec-check
+```
+
+`scripts/check_spec.py` needs only Python 3. It reports undefined IDs, evidence sections that do not
+exist, and broken links. It also checks that every "Owner direction" requirement names a working
+position, which `ai-spec-check` does not.
+
+`ai-spec-check` comes from [AI Framework](https://github.com/ChrisJokinen/ai-framework) and reads
+[`.ai-spec/checker.yaml`](.ai-spec/checker.yaml). It needs Python 3.10 or newer. Install the version
+that CI uses, preferably in a virtual environment:
+
+```bash
+python3 -m pip install "git+https://github.com/ChrisJokinen/ai-framework@f9331c12d1aa5da7b2a1e9b120c5a8f430ba7252"
+```
+
+It warns about citations of section numbers that appear twice in a source. Those warnings do not
+fail the check. The [evidence register](spec/evidence-register.md) lists the repeated numbers.
+
+Passing means the records are consistent. It does not mean that a requirement is right or that its
+evidence supports it.
 
 ## Source material
 

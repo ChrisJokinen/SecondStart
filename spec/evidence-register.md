@@ -37,8 +37,11 @@ a source document proposes or mentions it.
 E028 was added after the others because the file was missing from the first version of this
 register. Existing IDs were kept so that references stay stable.
 
-Cite evidence with the source's numbered section, such as `E023 §9`. In E010, section numbers 3 to
-16 appear twice, so check both passages.
+Cite evidence with the source's numbered section, such as `E023 §9`. Two sources repeat
+section numbers, so check both passages when a citation uses one of them:
+
+- E002: section 6 appears twice.
+- E010: sections 3 to 16 each appear twice.
 
 ## Quality of the source links
 

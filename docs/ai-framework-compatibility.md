@@ -2,11 +2,13 @@
 
 ## Scope
 
-This document distinguishes current AI Framework capabilities from future proposals. It does not
-claim that SecondStart can yet use an implemented framework product.
+This document distinguishes current AI Framework capabilities from future proposals. SecondStart uses
+one implemented framework tool, the provisional `ai-spec-check` command. It does not use any other
+framework product.
 
 AI Framework was reviewed as the repository in `ChrisJokinen/ai-framework`; OpenApprentice was
-reviewed as an applied example and not modified.
+reviewed as an applied example and not modified. Statements about the validator, CLI, and tests
+describe AI Framework at commit `f9331c1`, the version that SecondStart's CI installs.
 
 ## What AI Framework already supports
 
@@ -20,13 +22,18 @@ The current AI Framework repository provides:
 - visible human review gates;
 - provisional JSON Schemas for document envelopes, knowledge records, and semantic change
   contracts;
+- `ai-spec-check`, a local command that checks the structure of specification records, with
+  executable tests;
 - package and integration boundaries;
 - local-first and vendor-neutral principles;
 - a documented relationship to OpenApprentice.
 
-These are architectural and documentation capabilities. The repository README explicitly states
-that no runtime, CLI, repository analyzer, validator, agent integration, or executable test suite
-is currently shipped.
+Apart from `ai-spec-check`, these are architectural and documentation capabilities. The repository
+README states that no runtime, repository analyzer, or agent integration is shipped yet.
+
+`ai-spec-check` checks only structure: IDs, references, citations of numbered sections, coverage,
+and links. Passing does not mean that a requirement is right or that its evidence supports it. The
+tool and its configuration format are provisional and may change.
 
 ## What AI Framework is missing
 
@@ -34,7 +41,6 @@ The current repository does not implement:
 
 - a final `.ai-spec` standard;
 - project bootstrapping or migration tooling;
-- a structural validator or CI gate;
 - repository analyzers;
 - semantic change-impact analysis;
 - traceability queries;
@@ -42,8 +48,8 @@ The current repository does not implement:
 - provider or source-control integrations;
 - an implemented rule, evidence, question, conflict, or execution state lifecycle.
 
-Adoption of the existing guidance therefore requires manual project conventions and a toolchain
-selected or developed by a future change.
+Beyond structural checks, adoption of the existing guidance therefore requires manual project
+conventions and a toolchain selected or developed by a future change.
 
 ## What should remain SecondStart-specific
 
@@ -67,13 +73,16 @@ provides approved evidence.
 
 ## Candidate adoption pattern
 
-After the specification and decision model stabilize, SecondStart could add a project-owned
-`.ai-spec/` containing stable rules, open questions, evidence, feature specifications,
+SecondStart has a project-owned `.ai-spec/` folder that holds only `checker.yaml`, the
+`ai-spec-check` configuration. After the specification and decision model stabilize, SecondStart
+could extend it with stable rules, open questions, evidence, feature specifications,
 traceability, and execution state. Canonical markdown documents should remain authoritative;
 machine-readable indexes should link to them rather than copy full requirements.
 
 The initial markdown and `spec/` files in this repository are sufficient for an independent
-review, but they do not currently establish a framework-native `.ai-spec` layout.
+review. `ai-spec-check` reads them where they are, so the records have not moved into `.ai-spec/`.
+The `.ai-spec` standard is not final, and this repository does not claim to follow a
+framework-native layout.
 
 ## Impact on OpenApprentice
 
