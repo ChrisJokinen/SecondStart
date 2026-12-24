@@ -61,23 +61,24 @@ pushes to `main`.
 
 ```bash
 python3 scripts/check_spec.py
-ai-spec-check
+ai-spec-check --strict
 ```
 
 `scripts/check_spec.py` needs only Python 3. It reports undefined IDs, evidence sections that do not
-exist, and broken links. It also checks that every "Owner direction" requirement names a working
-position, which `ai-spec-check` does not.
+exist, and broken links. Both checkers also require every "Owner direction" requirement to name a
+working position.
 
 `ai-spec-check` comes from [AI Framework](https://github.com/ChrisJokinen/ai-framework) and reads
 [`.ai-spec/checker.yaml`](.ai-spec/checker.yaml). It needs Python 3.10 or newer. Install the version
 that CI uses, preferably in a virtual environment:
 
 ```bash
-python3 -m pip install "git+https://github.com/ChrisJokinen/ai-framework@f9331c12d1aa5da7b2a1e9b120c5a8f430ba7252"
+python3 -m pip install "git+https://github.com/ChrisJokinen/ai-framework@1deacc374087317471a130e4d9d5f20abcc6e825"
 ```
 
-It warns about citations of section numbers that appear twice in a source. Those warnings do not
-fail the check. The [evidence register](spec/evidence-register.md) lists the repeated numbers.
+With `--strict`, warnings also fail the check unless `accepted_warnings` in the configuration lists
+them with a reason. The accepted ones are citations of section numbers that appear twice in a source.
+The [evidence register](spec/evidence-register.md) lists the repeated numbers.
 
 Passing means the records are consistent. It does not mean that a requirement is right or that its
 evidence supports it.

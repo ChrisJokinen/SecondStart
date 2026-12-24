@@ -8,7 +8,7 @@ framework product.
 
 AI Framework was reviewed as the repository in `ChrisJokinen/ai-framework`; OpenApprentice was
 reviewed as an applied example and not modified. Statements about the validator, CLI, and tests
-describe AI Framework at commit `f9331c1`, the version that SecondStart's CI installs.
+describe AI Framework at commit `1deacc3`, the version that SecondStart's CI installs.
 
 ## What AI Framework already supports
 
