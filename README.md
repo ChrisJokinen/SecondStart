@@ -73,7 +73,7 @@ working position.
 that CI uses, preferably in a virtual environment:
 
 ```bash
-python3 -m pip install "git+https://github.com/ChrisJokinen/ai-framework@v0.1.0"
+python3 -m pip install "git+https://github.com/ChrisJokinen/ai-framework@v0.2.0"
 ```
 
 With `--strict`, warnings also fail the check unless `accepted_warnings` in the configuration lists
