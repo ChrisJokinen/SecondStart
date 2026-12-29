@@ -8,7 +8,7 @@ framework product.
 
 AI Framework was reviewed as the repository in `ChrisJokinen/ai-framework`; OpenApprentice was
 reviewed as an applied example and not modified. Statements about the validator, CLI, and tests
-describe AI Framework v0.2.0 (commit `84b9866`), the version that SecondStart's CI installs.
+describe AI Framework v0.9.0 (commit `e4feeab`), the version that SecondStart's CI installs.
 
 ## What AI Framework already supports
 
@@ -31,27 +31,33 @@ The current AI Framework repository provides:
 Apart from `ai-spec-check`, these are architectural and documentation capabilities. The repository
 README states that no runtime, repository analyzer, or agent integration is shipped yet.
 
-`ai-spec-check` checks only structure: IDs, references, field values, file registration, citations
-of numbered sections, coverage, and links. It can also compare the record version that a reference
-names with the current one, but SecondStart's records do not state versions. Passing does not mean
-that a requirement is right or that its evidence supports it. The tool and its configuration format
-are provisional and may change.
+SecondStart uses `ai-spec-check` only to check structure: IDs, references, field values, file
+registration, citations of numbered sections, coverage, and links. Passing does not mean that a
+requirement is right or that its evidence supports it. The tool and its configuration format are
+provisional and may change.
+
+The tool can also compare record versions. For projects that keep records in AI Framework's own
+format, it can check approvals, read recorded check results, report the status of each criterion, and
+apply gates that fail on chosen statuses. It does not run any checks itself. SecondStart keeps its
+records in its own Markdown tables and uses none of these features.
 
 ## What AI Framework is missing
 
 The current repository does not implement:
 
 - a final `.ai-spec` standard;
-- project bootstrapping or migration tooling;
+- project bootstrapping or migration tooling (there is a written guide for upgrading and converting
+  records, but no tool that rewrites them);
 - repository analyzers;
 - semantic change-impact analysis;
-- traceability queries beyond the coverage check in `ai-spec-check`;
-- verification execution and reporting;
+- traceability queries beyond the coverage report in `ai-spec-check`;
+- verification execution;
 - provider or source-control integrations;
-- an implemented rule, evidence, question, conflict, or execution state lifecycle.
+- a complete lifecycle for rules, evidence, questions, conflicts, or execution state, although
+  `ai-spec-check` covers parts of one, such as approvals and replaced records.
 
-Beyond structural checks, adoption of the existing guidance therefore requires manual project
-conventions and a toolchain selected or developed by a future change.
+Beyond what `ai-spec-check` covers, adoption of the existing guidance therefore requires manual
+project conventions and a toolchain selected or developed by a future change.
 
 ## What should remain SecondStart-specific
 
