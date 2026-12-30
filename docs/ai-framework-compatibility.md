@@ -8,7 +8,7 @@ framework product.
 
 AI Framework was reviewed as the repository in `ChrisJokinen/ai-framework`; OpenApprentice was
 reviewed as an applied example and not modified. Statements about the validator, CLI, and tests
-describe AI Framework v0.9.0 (commit `e4feeab`), the version that SecondStart's CI installs.
+describe AI Framework v0.10.0 (commit `aea06de`), the version that SecondStart's CI installs.
 
 ## What AI Framework already supports
 
@@ -20,8 +20,8 @@ The current AI Framework repository provides:
 - documented discovery, question, specification, implementation, verification, and
   synchronization stages;
 - visible human review gates;
-- provisional JSON Schemas for document envelopes, knowledge records, and semantic change
-  contracts;
+- provisional JSON Schemas for document envelopes, knowledge records, verification results, and
+  semantic change contracts;
 - `ai-spec-check`, a local command that checks the structure of specification records, with
   executable tests;
 - package and integration boundaries;
@@ -40,6 +40,9 @@ The tool can also compare record versions. For projects that keep records in AI 
 format, it can check approvals, read recorded check results, report the status of each criterion, and
 apply gates that fail on chosen statuses. It does not run any checks itself. SecondStart keeps its
 records in its own Markdown tables and uses none of these features.
+
+AI Framework's record format is now 0.9. That version changes only knowledge records, so it does not
+affect SecondStart's tables. The format of `.ai-spec/checker.yaml` has its own version, still 0.1.
 
 ## What AI Framework is missing
 
