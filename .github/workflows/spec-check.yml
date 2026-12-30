@@ -20,8 +20,8 @@ jobs:
           python-version: "3.12"
       - name: SecondStart checker
         run: python3 scripts/check_spec.py
-      # v0.9.0, pinned by commit so that a moved tag cannot change what runs.
+      # v0.10.0, pinned by commit so that a moved tag cannot change what runs.
       - name: Install ai-spec-check
-        run: python3 -m pip install "git+https://github.com/ChrisJokinen/ai-framework@e4feeabba2f1c23abb045faa45e0bb739313fa1e"
+        run: python3 -m pip install "git+https://github.com/ChrisJokinen/ai-framework@aea06de998cca37f832cd8e0296666cc9a945f4b"
       - name: AI Framework checker
         run: ai-spec-check --strict
